@@ -7,7 +7,7 @@ Mobilní webová aplikace (PWA) bez serverové databáze a bez externích knihov
 
 1. Rozbal ZIP do počítače.
 2. Otevři svůj veřejný GitHub repozitář.
-3. Klikni **Add file → Upload files**. Nahraj obsah rozbalené složky tak, aby index.html byl v kořenovém adresáři repozitáře. Zachovej složku icons/. Nenahrávej osobní JSON s tréninkovými daty.
+3. Klikni **Add file → Upload files**. Nahraj obsah rozbalené složky tak, aby index.html byl v kořenovém adresáři repozitáře. Ikony icon-192.png a icon-512.png patří do kořenového adresáře. Nenahrávej osobní JSON s tréninkovými daty.
 4. Klikni **Commit changes**.
 5. Otevři **Settings → Pages**.
 6. V **Build and deployment** vyber **Deploy from a branch**, větev **main** a složku **/(root)**. Klikni **Save**.
