@@ -23,7 +23,7 @@ const PBCloud = (() => {
     return {url:u.origin,key:k};
   }
   class Client {
-    constructor(settings,saveSession=async()=>{}, fetcher=globalThis.fetch){this.settings=settings;this.saveSession=saveSession;this.fetcher=fetcher;this.refreshing=null;}
+    constructor(settings,saveSession=async()=>{}, fetcher=(...args)=>globalThis.fetch(...args)){this.settings=settings;this.saveSession=saveSession;this.fetcher=fetcher;this.refreshing=null;}
     async req(path,{method='GET',body,token,prefer}={}){
       const headers={apikey:this.settings.key,Accept:'application/json'};
       if(body!==undefined)headers['Content-Type']='application/json';
