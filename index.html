@@ -6,23 +6,23 @@
   <meta name="theme-color" content="#111312">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="PB 4.0">
+  <meta name="apple-mobile-web-app-title" content="PB 4.1">
   <meta name="description" content="Osobní powerbuildingový tréninkový deník">
   <link rel="manifest" href="./manifest.json">
   <link rel="apple-touch-icon" href="./icon-192.png">
   <link rel="icon" href="./icon-192.png">
   <link rel="stylesheet" href="./style.css">
-  <title>Powerbuilding Tracker 4.0</title>
+  <title>Powerbuilding Tracker 4.1</title>
 </head>
 <body>
   <div class="shell">
     <aside class="sidebar">
-      <a class="brand" href="#home" data-nav="home"><img src="./icon-192.png" alt="" width="44" height="44"><span><strong>POWERBUILDING</strong><small>TRACKER 4.0</small></span></a>
+      <a class="brand" href="#home" data-nav="home"><img src="./icon-192.png" alt="" width="44" height="44"><span><strong>POWERBUILDING</strong><small>TRACKER 4.1</small></span></a>
       <nav class="desktop-nav" aria-label="Hlavní navigace"></nav>
       <div class="side-foot"><span class="live-dot"></span><span>Lokální tréninkový deník</span></div>
     </aside>
     <main>
-      <header class="topbar"><a class="mobile-brand" href="#home" data-nav="home"><img src="./icon-192.png" alt="" width="32" height="32"><strong>PB<span> / </span>4.0</strong></a><span id="save-state" class="save-state" aria-live="polite">Lokální data</span></header>
+      <header class="topbar"><a class="mobile-brand" href="#home" data-nav="home"><img src="./icon-192.png" alt="" width="32" height="32"><strong>PB<span> / </span>4.1</strong></a><span id="cloud-top-status" class="cloud-top-status" hidden></span><span id="save-state" class="save-state" aria-live="polite">Lokální data</span></header>
       <div id="view" class="view" tabindex="-1"></div>
     </main>
     <nav class="bottom-nav" aria-label="Mobilní navigace"></nav>
@@ -31,6 +31,10 @@
   <dialog id="modal"><div id="modal-content"></div></dialog>
   <div id="toast" class="toast" role="status" hidden></div>
   <script src="./core.js"></script>
+  <script src="./recovery.js"></script>
+  <script src="./cloud-core.js"></script>
+  <script src="./extensions.js"></script>
+  <script src="./cloud-ui.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
